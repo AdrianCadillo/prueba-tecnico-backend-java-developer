@@ -9,6 +9,7 @@ Tener Docker desktop instalado
 ✅ clonar el proyecto
 ✅ clonar el proyecto (git clone <URL_DEL_REPOSITORIO>)
 ✅ Entrar al proyecto
+✅ mvn clean verify (generar el target)
 ✅ construir la imagen (docker compose build)
 ✅ ejecutar la aplicacion (docker compose up)
 ✅ se creara un sevidor en el puerto 8080
