@@ -1,0 +1,9 @@
+com\practicapruebatecnica\prueba\exception\ResourceNotFoundException.class
+com\practicapruebatecnica\prueba\model\Producto.class
+com\practicapruebatecnica\prueba\exception\GlobalExceptionHandler.class
+com\practicapruebatecnica\prueba\PruebaApplication.class
+com\practicapruebatecnica\prueba\controller\ProductoController.class
+com\practicapruebatecnica\prueba\dto\ErrorResponse.class
+com\practicapruebatecnica\prueba\servicios\ProductoServiceImpl.class
+com\practicapruebatecnica\prueba\Repo\IProducto.class
+com\practicapruebatecnica\prueba\servicios\IProductoService.class
