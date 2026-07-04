@@ -17,6 +17,10 @@ ejemplo : http://localhost:8080/
 
 ○ Instrucciones para ejecutar los tests y generar el reporte de cobertura.
 
+- ejecutar mvn clean test   | mvnw clean test
+
+○ Ejemplos de consumo de los endpoints (cURL o colección de Postman).
+
 ✅El proyecto trata para hacer un crud de productos , tiene 5 endpoints
  
   👉 PARA CONSULTAR TODOS LOS PRODUCTOS EXISTENTES  (USANDO POSTMAN O CUALQUIER NAVEGADOR)
