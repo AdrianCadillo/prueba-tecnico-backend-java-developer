@@ -1,8 +1,10 @@
+Microservicio para gestión de productos 
+
 ○ Instrucciones para compilar y ejecutar mediante Docker.
 
 - REQUISITOS
 
-Tener Docker desktop instalado
+Tener Docker desktop instalado y java jdk 17 o superior.
 
 - PASOS PARA CORRER EL PROYECTO
 
